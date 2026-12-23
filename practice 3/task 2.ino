@@ -1,3 +1,5 @@
+#include <Arduino.h>
+
 const int LED = 9;
 const int BUTTON = 2;
 
