@@ -16,27 +16,27 @@ void setup() {
 
 void loop() {
   Serial.print("t="); Serial.print(millis()); Serial.println(" ms phase=GREEN");
-  digitalWrite(green, HIGH); //загорелся зелёный (5 сек)
+  digitalWrite(green, HIGH); 
   delay(time5);              
   digitalWrite(green, LOW); 
   
-  for (int i=0; i<3; i++) { //зелёный мигает 3 раза
+  for (int i=0; i<3; i++) { 
     Serial.print("t="); Serial.print(millis()); Serial.println(" ms phase=GREEN_BLINK");
     digitalWrite(green, HIGH); delay(time1);
     digitalWrite(green, LOW); delay(time1);
   }
 
   Serial.print("t="); Serial.print(millis()); Serial.println(" ms phase=YELLOW");
-  digitalWrite(yellow, HIGH); //загорелся жёлтый (2 сек)
+  digitalWrite(yellow, HIGH); 
   delay(time2);
   digitalWrite(yellow, LOW);
   
   Serial.print("t="); Serial.print(millis()); Serial.println(" ms phase=RED");
-  digitalWrite(red, HIGH); //загорелся красный (5 сек)
+  digitalWrite(red, HIGH); 
   delay(time5);
 
   Serial.print("t="); Serial.print(millis()); Serial.println(" ms phase=RED_YELLOW");
-  digitalWrite(yellow, HIGH); //загорелся жёлтый (2 сек) + красный
+  digitalWrite(yellow, HIGH); 
   delay(time2);
   digitalWrite(red, LOW);
   digitalWrite(yellow, LOW);
