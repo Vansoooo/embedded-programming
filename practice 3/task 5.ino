@@ -1,3 +1,4 @@
+#include <Arduino.h>
 #include <Keypad.h>
 
 const byte ROWS = 4;
