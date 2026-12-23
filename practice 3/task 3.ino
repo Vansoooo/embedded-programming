@@ -1,3 +1,5 @@
+#include <Arduino.h>
+
 const int LED1 = 9, LED2 = 8, BUTTON = 2;
 const unsigned long SHORT_MAX = 500, LONG_MIN = 1000, LED2_HOLD = 3000, DEBOUNCE = 50;
 
