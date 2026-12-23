@@ -14,19 +14,19 @@ void setup() {
 }
 
 void loop() {
-  digitalWrite(green, HIGH); //загорелся зелёный (5 сек)
+  digitalWrite(green, HIGH);
   delay(time5);              
   digitalWrite(green, LOW); 
-  for (int i=0; i<3; i++) { //зелёный мигает 3 раза
+  for (int i=0; i<3; i++) { 
     digitalWrite(green, HIGH); delay(time1);
     digitalWrite(green, LOW); delay(time1);
   }
-  digitalWrite(yellow, HIGH); //загорелся жёлтый (2 сек)
+  digitalWrite(yellow, HIGH); 
   delay(time2);
   digitalWrite(yellow, LOW);
-  digitalWrite(red, HIGH); //загорелся красный (5 сек)
+  digitalWrite(red, HIGH); 
   delay(time5);
-  digitalWrite(yellow, HIGH); //загорелся жёлтый (2 сек) + красный
+  digitalWrite(yellow, HIGH);
   delay(time2);
   digitalWrite(red, LOW);
   digitalWrite(yellow, LOW);
