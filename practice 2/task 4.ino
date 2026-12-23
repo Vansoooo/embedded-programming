@@ -1,3 +1,5 @@
+#include <Arduino.h>
+
 int red = 10;
 int yellow = 9;
 int green = 8;
