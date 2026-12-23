@@ -67,7 +67,7 @@ void loop() {
   if (now - changeTime > DEBOUNCE && raw != stable) {
     stable = raw;
     if (stable == LOW) {
-      effect = (effect + 1) % 4;   // 4 эффекта, по кругу
+      effect = (effect + 1) % 4;   
       allOff();
       Serial.print("effect ");
       Serial.println(effect);
