@@ -1,3 +1,5 @@
+#include <Arduino.h>
+
 const int LEDS[] = {3, 4, 5, 6, 7, 8};
 const int LED_COUNT = sizeof(LEDS) / sizeof(LEDS[0]);
 
